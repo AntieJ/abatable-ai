@@ -1,0 +1,7 @@
+{
+  "name": "prd",
+  "description": "Generate discovery-stage PRDs from customer evidence, strategic context, and Linear — replicating the PM thinking process before writing",
+  "author": {
+    "name": "Abatable"
+  }
+}
